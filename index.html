@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NGBDHKY9RR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NGBDHKY9RR');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dança em Sincronia — Arte, técnica e fé em movimento</title>
+<meta name="description" content="Blog sobre dança em ministérios cristãos: técnica, teologia da arte e histórias reais para quem dança pela glória de Deus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500;1,9..144,600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #F8EEE3;
+    --bg-warm: #F3E4D4;
+    --ink: #241820;
+    --ink-soft: #4A3B42;
+    --wine: #4A1F2E;
+    --wine-deep: #331521;
+    --gold: #C08A2E;
+    --gold-light: #E3B667;
+    --sage: #6E8F6B;
+    --sage-deep: #4F6B4D;
+    --line: rgba(36,24,32,0.14);
+    --paper: #FFFBF6;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Karla', sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit;}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 24px;}
+  .eyebrow{
+    font-family:'Karla', sans-serif;
+    font-weight:700;
+    font-size:0.72rem;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--gold);
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    letter-spacing:-0.01em;
+    color:var(--wine-deep);
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(248,238,227,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 24px;
+    max-width:1120px; margin:0 auto;
+  }
+  .logo{
+    font-family:'Fraunces', serif;
+    font-style:italic;
+    font-weight:600;
+    font-size:1.35rem;
+    color:var(--wine-deep);
+  }
+  .logo span{color:var(--gold);}
+  .nav-links{
+    display:flex; gap:32px; align-items:center;
+    font-size:0.92rem; font-weight:600;
+  }
+  .nav-links a{ text-decoration:none; position:relative; padding:4px 0;}
+  .nav-links a:not(.btn)::after{
+    content:''; position:absolute; left:0; bottom:0; width:0; height:2px;
+    background:var(--gold); transition:width .25s ease;
+  }
+  .nav-links a:not(.btn):hover::after{width:100%;}
+  .btn{
+    background:var(--wine); color:var(--paper) !important;
+    padding:10px 20px; border-radius:100px;
+    text-decoration:none; font-weight:700; font-size:0.86rem;
+    transition:background .2s ease, transform .2s ease;
+  }
+  .btn:hover{background:var(--wine-deep); transform:translateY(-1px);}
+  .menu-toggle{display:none; background:none; border:none; font-size:1.6rem; color:var(--wine-deep); cursor:pointer;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative; overflow:hidden;
+    padding:88px 0 64px;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1.1fr 0.9fr; gap:48px; align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(2.6rem, 5.2vw, 4.2rem);
+    line-height:1.04;
+    margin:18px 0 22px;
+  }
+  .hero h1 em{
+    font-style:italic; color:var(--gold);
+  }
+  .hero p.lead{
+    font-size:1.15rem; color:var(--ink-soft); max-width:46ch; margin-bottom:32px;
+  }
+  .hero-ctas{display:flex; gap:16px; flex-wrap:wrap;}
+  .btn-outline{
+    border:2px solid var(--wine); color:var(--wine); padding:9px 20px;
+    border-radius:100px; text-decoration:none; font-weight:700; font-size:0.86rem;
+    transition:all .2s ease;
+  }
+  .btn-outline:hover{background:var(--wine); color:var(--paper);}
+
+  .arcs{
+    position:relative; height:420px; width:100%;
+  }
+  .arcs svg{width:100%; height:100%;}
+  .arc-path{
+    fill:none; stroke-linecap:round;
+  }
+  @media (prefers-reduced-motion: no-preference){
+    .arc-a{ animation: draw 2.4s ease forwards; }
+    .arc-b{ animation: draw 2.4s ease .25s forwards; }
+    .arc-c{ animation: draw 2.4s ease .5s forwards; }
+    @keyframes draw{
+      from{ stroke-dashoffset:900; }
+      to{ stroke-dashoffset:0; }
+    }
+  }
+
+  /* Rhythm marquee */
+  .rhythm{
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    background:var(--bg-warm);
+    padding:14px 0; overflow:hidden; white-space:nowrap;
+  }
+  .rhythm-inner{
+    display:inline-flex; gap:48px;
+    font-family:'Fraunces', serif; font-style:italic; font-size:1.1rem;
+    color:var(--wine); opacity:0.55;
+    animation:scroll 22s linear infinite;
+  }
+  @media (prefers-reduced-motion: reduce){ .rhythm-inner{animation:none;} }
+  @keyframes scroll{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+  }
+
+  /* ---------- SOBRE ---------- */
+  .about{ padding:96px 0; }
+  .about-grid{
+    display:grid; grid-template-columns:0.8fr 1.2fr; gap:56px; align-items:start;
+  }
+  .about h2{font-size:clamp(1.9rem,3vw,2.6rem); margin-bottom:8px;}
+  .about-body p{color:var(--ink-soft); margin-bottom:18px; font-size:1.05rem;}
+  .about-body p:first-child{
+    font-family:'Fraunces', serif; font-size:1.3rem; color:var(--wine-deep);
+    line-height:1.5;
+  }
+  .author-signature{
+    margin-top:24px; padding-top:20px; border-top:1px solid var(--line);
+    display:flex; align-items:center; gap:14px;
+  }
+  .author-signature .sig-name{
+    font-family:'Fraunces', serif; font-style:italic; font-weight:600;
+    font-size:1.05rem; color:var(--wine-deep);
+  }
+  .author-signature .sig-role{
+    font-size:0.8rem; color:var(--ink-soft);
+  }
+
+  /* ---------- PILARES ---------- */
+  .pilares{ padding:96px 0; background:var(--wine-deep); color:var(--paper); }
+  .pilares .eyebrow{color:var(--gold-light);}
+  .pilares h2{color:var(--paper); font-size:clamp(1.9rem,3vw,2.6rem); margin-bottom:48px; max-width:20ch;}
+  .pilar-grid{
+    display:grid; grid-template-columns:repeat(5,1fr); gap:1px;
+    background:rgba(255,255,255,0.14);
+    border:1px solid rgba(255,255,255,0.14);
+  }
+  .pilar-card{
+    background:var(--wine-deep); padding:32px 22px; min-height:260px;
+    display:flex; flex-direction:column; justify-content:space-between;
+    transition:background .25s ease;
+  }
+  .pilar-card:hover{background:#3c1826;}
+  .pilar-count{
+    font-family:'Fraunces', serif; font-style:italic; font-size:2.4rem; color:var(--gold);
+    line-height:1;
+  }
+  .pilar-card h3{ color:var(--paper); font-size:1.15rem; margin:18px 0 10px; font-weight:600;}
+  .pilar-card p{ color:rgba(255,251,246,0.72); font-size:0.92rem; }
+
+  /* ---------- ARTIGOS ---------- */
+  .artigos{ padding:96px 0; }
+  .artigos-head{
+    display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:44px; gap:24px; flex-wrap:wrap;
+  }
+  .artigos-head h2{font-size:clamp(1.9rem,3vw,2.6rem);}
+  .article-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:28px;
+  }
+  .article-card{
+    background:var(--paper); border:1px solid var(--line); border-radius:4px;
+    overflow:hidden; text-decoration:none; color:var(--ink);
+    display:flex; flex-direction:column;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .article-card:hover{ transform:translateY(-4px); box-shadow:0 14px 28px rgba(74,31,46,0.14); }
+  .article-thumb{
+    height:140px; display:flex; align-items:center; justify-content:center;
+    font-family:'Fraunces', serif; font-style:italic; font-size:1rem; color:rgba(255,255,255,0.85);
+  }
+  .thumb-1{background:linear-gradient(135deg, var(--wine), var(--sage-deep));}
+  .thumb-2{background:linear-gradient(135deg, var(--gold), var(--wine));}
+  .thumb-3{background:linear-gradient(135deg, var(--sage), var(--wine-deep));}
+  .thumb-4{background:linear-gradient(135deg, var(--gold-light), var(--sage-deep));}
+  .thumb-5{background:linear-gradient(135deg, var(--wine), var(--gold));}
+  .thumb-6{background:linear-gradient(135deg, var(--gold), var(--sage-deep));}
+  .thumb-7{background:linear-gradient(135deg, var(--sage-deep), var(--gold));}
+  .thumb-8{background:linear-gradient(135deg, var(--wine-deep), var(--gold));}
+  .thumb-9{background:linear-gradient(135deg, var(--sage), var(--wine));}
+  .thumb-10{background:linear-gradient(135deg, var(--sage-deep), var(--sage));}
+  .thumb-11{background:linear-gradient(135deg, var(--gold), var(--wine-deep));}
+  .thumb-12{background:linear-gradient(135deg, var(--gold-light), var(--wine));}
+  .article-body{ padding:22px 22px 26px; flex:1; display:flex; flex-direction:column;}
+  .tag{
+    font-size:0.7rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase;
+    color:var(--sage-deep); margin-bottom:10px;
+  }
+  .article-body h3{
+    font-size:1.18rem; margin-bottom:10px; line-height:1.3;
+  }
+  .article-body p{ color:var(--ink-soft); font-size:0.92rem; flex:1; }
+  .read-more{
+    margin-top:16px; font-size:0.84rem; font-weight:700; color:var(--wine);
+  }
+
+  /* ---------- CTA WORKSHOP ---------- */
+  .cta-band{
+    background:var(--bg-warm); border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    padding:72px 0;
+  }
+  .cta-inner{
+    display:flex; align-items:center; justify-content:space-between; gap:32px; flex-wrap:wrap;
+  }
+  .cta-inner h2{ font-size:clamp(1.7rem,2.6vw,2.2rem); max-width:26ch;}
+  .cta-inner p{ color:var(--ink-soft); margin-top:8px; max-width:42ch;}
+
+  /* ---------- FOOTER ---------- */
+  footer{ background:var(--wine-deep); color:rgba(255,251,246,0.75); padding:56px 0 28px;}
+  .footer-grid{ display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:40px; margin-bottom:40px;}
+  footer h4{ color:var(--paper); font-family:'Fraunces',serif; font-style:italic; font-weight:500; margin-bottom:14px; font-size:1.1rem;}
+  footer a{ text-decoration:none; color:rgba(255,251,246,0.75); display:block; margin-bottom:8px; font-size:0.92rem;}
+  footer a:hover{ color:var(--gold-light); }
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,0.12); padding-top:22px;
+    font-size:0.82rem; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:860px){
+    .hero-grid{ grid-template-columns:1fr; }
+    .arcs{ height:260px; order:-1; }
+    .about-grid{ grid-template-columns:1fr; }
+    .pilar-grid{ grid-template-columns:repeat(2,1fr); }
+    .article-grid{ grid-template-columns:1fr 1fr; }
+    .footer-grid{ grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width:600px){
+    .nav-links{
+      position:fixed; top:64px; left:0; right:0; background:var(--paper);
+      flex-direction:column; align-items:flex-start; gap:0;
+      border-bottom:1px solid var(--line);
+      transform:translateY(-140%); transition:transform .25s ease;
+      padding:8px 24px 20px;
+    }
+    .nav-links.open{ transform:translateY(0); }
+    .nav-links a{ width:100%; padding:12px 0; border-bottom:1px solid var(--line); }
+    .menu-toggle{ display:block; }
+    .pilar-grid{ grid-template-columns:1fr; }
+    .article-grid{ grid-template-columns:1fr; }
+    .footer-grid{ grid-template-columns:1fr; }
+    .cta-inner{ flex-direction:column; align-items:flex-start; }
+  }
+
+  :focus-visible{ outline:3px solid var(--gold); outline-offset:2px; }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#" class="logo">Dança em <span>Sincronia</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#sobre">Sobre</a>
+      <a href="#pilares">Pilares</a>
+      <a href="#artigos">Artigos</a>
+      <a href="produtos.html">Materiais</a>
+      <a href="novidades.html">Novidades</a>
+      <a href="quem-sou.html">Quem Sou</a>
+      <a href="contato.html">Contato</a>
+      <a href="#workshop" class="btn">Ver Workshop</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Técnica · Teologia · Testemunho</p>
+      <h1>Dançar é adorar<br>com o corpo <em>em sincronia</em></h1>
+      <p class="lead">Um espaço para dançarinos de ministérios cristãos evoluírem tecnicamente sem perder o propósito — do primeiro passo ao palco, do iniciante ao experiente, na mesma sala.</p>
+      <div class="hero-ctas">
+        <a href="#artigos" class="btn">Ler os artigos</a>
+        <a href="#workshop" class="btn-outline">Conhecer o workshop</a>
+      </div>
+    </div>
+    <div class="arcs" aria-hidden="true">
+      <svg viewBox="0 0 400 420">
+        <path class="arc-path arc-a" d="M 40 380 Q 200 40 360 380" stroke="#C08A2E" stroke-width="3" stroke-dasharray="900" stroke-dashoffset="0"/>
+        <path class="arc-path arc-b" d="M 70 380 Q 200 100 330 380" stroke="#6E8F6B" stroke-width="3" stroke-dasharray="900" stroke-dashoffset="0"/>
+        <path class="arc-path arc-c" d="M 100 380 Q 200 170 300 380" stroke="#4A1F2E" stroke-width="3" stroke-dasharray="900" stroke-dashoffset="0"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="rhythm" aria-hidden="true">
+  <div class="rhythm-inner">
+    <span>5 · 6 · 7 · 8</span><span>técnica</span><span>propósito</span><span>comunidade</span><span>movimento</span>
+    <span>5 · 6 · 7 · 8</span><span>técnica</span><span>propósito</span><span>comunidade</span><span>movimento</span>
+  </div>
+</div>
+
+<section class="about" id="sobre">
+  <div class="wrap about-grid">
+    <div>
+      <p class="eyebrow">Sobre o blog</p>
+      <h2>Para quem já dança e serve.</h2>
+    </div>
+    <div class="about-body">
+      <p>Este não é um blog para quem está começando do zero — é para quem já está na sala de ensaio, já serve no ministério, e sente que falta um caminho técnico claro entre "iniciante" e "experiente".</p>
+      <p>Escrevo sobre técnica de dança aplicada à realidade de turmas mistas, sobre o que a Bíblia realmente diz sobre dança e adoração, e sobre a gestão prática de um ministério — porque liderar uma equipe de dança exige tanto preparo quanto qualquer coreografia.</p>
+      <p>Cada artigo aqui nasce de uma pergunta real: de alunos, de líderes de ministério, e da minha própria caminhada ensinando dança em comunidades de fé pelo mundo.</p>
+      <div class="author-signature">
+        <div>
+          <div class="sig-name">Sandro Junio Delfino Amaral</div>
+          <div class="sig-role">Idealizador de Dança em Sincronia</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pilares" id="pilares">
+  <div class="wrap">
+    <p class="eyebrow">O que você encontra aqui</p>
+    <h2>Cinco tempos, um só movimento.</h2>
+    <div class="pilar-grid">
+      <div class="pilar-card">
+        <span class="pilar-count">1</span>
+        <div>
+          <h3>Técnica na Prática</h3>
+          <p>Correções, treinos e progressões para evoluir tecnicamente, passo a passo.</p>
+        </div>
+      </div>
+      <div class="pilar-card">
+        <span class="pilar-count">2</span>
+        <div>
+          <h3>Dança como Adoração</h3>
+          <p>Teologia da arte, dança na Bíblia e o propósito espiritual do movimento.</p>
+        </div>
+      </div>
+      <div class="pilar-card">
+        <span class="pilar-count">3</span>
+        <div>
+          <h3>Gestão de Ministério</h3>
+          <p>Como liderar turmas mistas, organizar ensaios e formar equipe.</p>
+        </div>
+      </div>
+      <div class="pilar-card">
+        <span class="pilar-count">4</span>
+        <div>
+          <h3>Histórias Reais</h3>
+          <p>Testemunhos de dançarinos e ministérios — os bastidores da jornada.</p>
+        </div>
+      </div>
+      <div class="pilar-card">
+        <span class="pilar-count">5</span>
+        <div>
+          <h3>Comece Aqui</h3>
+          <p>Para quem tem vontade, mas ainda não deu o primeiro passo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:56px 0; background:var(--bg-warm); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="wrap" style="display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;">
+    <div>
+      <p class="eyebrow">Para levar com você</p>
+      <h2 style="font-size:clamp(1.5rem,2.4vw,1.9rem); margin-top:6px;">eBooks de técnica, teologia e ministério</h2>
+      <p style="color:var(--ink-soft); margin-top:6px; max-width:44ch;">Materiais práticos para continuar sua jornada no seu tempo, direto do celular.</p>
+    </div>
+    <a href="produtos.html" class="btn">Ver materiais</a>
+  </div>
+</section>
+
+<section class="artigos" id="artigos">
+  <div class="wrap">
+    <div class="artigos-head">
+      <div>
+        <p class="eyebrow">Leitura recente</p>
+        <h2>Artigos em destaque</h2>
+      </div>
+    </div>
+    <div class="article-grid">
+      <a href="artigo-tecnica-turmas-mistas.html" class="article-card">
+        <div class="article-thumb thumb-1">Técnica na Prática</div>
+        <div class="article-body">
+          <span class="tag">Técnica na Prática</span>
+          <h3>Como ensinar técnica avançada sem excluir quem está começando</h3>
+          <p>O método para conduzir uma aula onde todo mundo evolui, do primeiro ensaio ao dançarino de 10 anos.</p>
+          <span class="read-more">Ler artigo →</span>
+        </div>
+      </a>
+      <a href="artigo-danca-na-biblia.html" class="article-card">
+        <div class="article-thumb thumb-2">Dança como Adoração</div>
+        <div class="article-body">
+          <span class="tag">Dança como Adoração</span>
+          <h3>O que a Bíblia diz sobre dança? 7 passagens que você precisa conhecer</h3>
+          <p>Um mergulho nos textos bíblicos que fundamentam a dança como expressão legítima de adoração.</p>
+          <span class="read-more">Ler artigo →</span>
+        </div>
+      </a>
+      <a href="artigo-coreografia-turmas-mistas.html" class="article-card">
+        <div class="article-thumb thumb-3">Gestão de Ministério</div>
+        <div class="article-body">
+          <span class="tag">Gestão de Ministério</span>
+          <h3>Como montar coreografias para turmas com níveis técnicos diferentes</h3>
+          <p>Estratégias práticas de formação e contagem para que ninguém fique para trás na coreografia.</p>
+          <span class="read-more">Ler artigo →</span>
+        </div>
+      </a>
+      <a href="artigo-nunca-dancei-antes.html" class="article-card">
+        <div class="article-thumb thumb-4">Comece Aqui</div>
+        <div class="article-body">
+          <span class="tag">Comece Aqui</span>
+          <h3>Nunca dancei antes, posso entrar no ministério de dança?</h3>
+          <p>Um guia acolhedor para quem sente o chamado mas tem medo de não ter experiência suficiente.</p>
+          <span class="read-more">Ler artigo →</span>
+        </div>
+      </a>
+      <a href="artigo-erros-tecnicos-comuns.html" class="article-card">
+        <div class="article-thumb thumb-5">Técnica na Prática</div>
+        <div class="article-body">
+          <span class="tag">Técnica na Prática</span>
+          <h3>5 erros técnicos mais comuns em ministérios de dança</h3>
+          <p>Os erros que mais aparecem em turmas de ministério e como corrigi-los, do iniciante ao avançado.</p>
+          <span class="read-more">Ler artigo →</span>
+        </div>
+      </a>
+      <a href="artigo-ministerio-ou-performance.html" class="article-card">
+        <div class="article-thumb thumb-6">Dança como Adoração</div>
+        <div class="article-body">
+          <span class="tag">Dança como Adoração</span>
+          <h3>Dança é ministério ou performance? Como equilibrar técnica e propósito</h3>
+          <p>Como buscar excelência técnica sem perder de vista o propósito espiritual da dança.</p>
+          <span class="read-more">Ler artigo →</span>
+        </div>
+      </a>
+      <a href="artigo-ensaios-eficientes.html" class="article-card">
+        <div class="article-thumb thumb-7">Gestão de Ministério</div>
+        <div class="article-body">
+          <span class="tag">Gestão de Ministério</span>
+          <h3>Guia para líderes: como organizar ensaios eficientes em pouco tempo</h3>
+          <p>Um modelo prático de 90 minutos para aproveitar ao máximo o tempo limitado de ensaio.</p>
+          <span class="read-more">Ler artigo →</span>
+        </div>
+      </a>
+      <a href="artigo-preparar-coracao-culto.html" class="article-card">
+        <div class="article-thumb thumb-8">Dança como Adoração</div>
+        <div class="article-body">
+          <span class="tag">Dança como Adoração</span>
+          <h3>Como preparar o coração antes de dançar em um culto</h3>
+          <p>Um roteiro prático de preparação espiritual para os minutos antes de servir.</p>
+          <span class="read-more">Ler artigo →</span>
+        </div>
+      </a>
+      <a href="artigo-tamanho-ministerio.html" class="article-card">
+        <div class="article-thumb thumb-9">Gestão de Ministério</div>
+        <div class="article-body">
+          <span class="tag">Gestão de Ministério</span>
+          <h3>Quantas pessoas seu ministério precisa para funcionar bem?</h3>
+          <p>Um guia para dimensionar sua equipe de acordo com a realidade da sua igreja.</p>
+          <span class="read-more">Ler artigo →</span>
+        </div>
+      </a>
+      <a href="artigo-aquecimento-alongamento.html" class="article-card">
+        <div class="article-thumb thumb-10">Técnica na Prática</div>
+        <div class="article-body">
+          <span class="tag">Técnica na Prática</span>
+          <h3>Aquecimento e alongamento: o que todo dançarino de ministério precisa saber</h3>
+          <p>Guia prático para prevenir lesões e melhorar a performance técnica.</p>
+          <span class="read-more">Ler artigo →</span>
+        </div>
+      </a>
+      <a href="artigo-davi-dancou.html" class="article-card">
+        <div class="article-thumb thumb-11">Dança como Adoração</div>
+        <div class="article-body">
+          <span class="tag">Dança como Adoração</span>
+          <h3>Davi dançou diante do Senhor: o que isso ensina sobre adoração sem vergonha</h3>
+          <p>O que a dança de Davi diante da arca ensina sobre adorar sem se importar com o julgamento humano.</p>
+          <span class="read-more">Ler artigo →</span>
+        </div>
+      </a>
+      <a href="artigo-vergonha-de-dancar.html" class="article-card">
+        <div class="article-thumb thumb-12">Comece Aqui</div>
+        <div class="article-body">
+          <span class="tag">Comece Aqui</span>
+          <h3>Tenho vergonha de dançar na frente dos outros — como superar</h3>
+          <p>Um caminho prático e acolhedor para lidar com a vergonha de dançar em público.</p>
+          <span class="read-more">Ler artigo →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" id="workshop">
+  <div class="wrap cta-inner">
+    <div>
+      <p class="eyebrow">Workshop ao vivo · Em breve</p>
+      <h2>Dança em Sincronia: técnica para todo nível no seu ministério</h2>
+      <p>2 aulas ao vivo, com eBook de bônus para os primeiros inscritos. Data em definição — entre no grupo para ser avisado(a) em primeira mão.</p>
+    </div>
+    <a href="https://chat.whatsapp.com/EiyjzE98fac7EIxm6pbpyz?s=cl&amp;p=a&amp;mlu=0&amp;ilr=0" target="_blank" rel="noopener" class="btn">Quero ser avisado(a)</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Dança em Sincronia</h4>
+        <p style="max-width:32ch; font-size:0.92rem;">Técnica, teologia e testemunhos para quem dança pela glória de Deus — do primeiro passo ao palco.</p>
+      </div>
+      <div>
+        <h4>Navegar</h4>
+        <a href="#sobre">Sobre</a>
+        <a href="#pilares">Pilares</a>
+        <a href="#artigos">Artigos</a>
+        <a href="produtos.html">Materiais</a>
+        <a href="novidades.html">Novidades</a>
+        <a href="quem-sou.html">Quem Sou</a>
+        <a href="contato.html">Contato</a>
+        <a href="#workshop">Workshop</a>
+      </div>
+      <div>
+        <h4>Conecte-se</h4>
+        <a href="https://www.instagram.com/studio.worship.academy?igsh=MTlnMGJhb3I5cDI3bg==" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://chat.whatsapp.com/EiyjzE98fac7EIxm6pbpyz?s=cl&amp;p=a&amp;mlu=0&amp;ilr=0" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:studioworshipacademy@gmail.com">E-mail</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Dança em Sincronia. Todos os direitos reservados.</span>
+      <span>Feito com propósito, para a glória de Deus.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.getElementById('menuToggle');
+  const links = document.getElementById('navLinks');
+  toggle.addEventListener('click', () => links.classList.toggle('open'));
+  document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+</script>
+
+</body>
+</html>

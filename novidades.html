@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NGBDHKY9RR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NGBDHKY9RR');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Novidades — Dança em Sincronia</title>
+<meta name="description" content="Fique por dentro dos próximos workshops, aulas e eventos ao vivo de Dança em Sincronia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500;1,9..144,600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #F8EEE3; --bg-warm:#F3E4D4; --ink:#241820; --ink-soft:#4A3B42;
+    --wine:#4A1F2E; --wine-deep:#331521; --gold:#C08A2E; --gold-light:#E3B667;
+    --sage:#6E8F6B; --sage-deep:#4F6B4D; --line:rgba(36,24,32,0.14); --paper:#FFFBF6;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{ background:var(--bg); color:var(--ink); font-family:'Karla',sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased;}
+  a{color:inherit;}
+  .wrap{max-width:900px; margin:0 auto; padding:0 24px;}
+  h1,h2,h3{ font-family:'Fraunces', serif; font-weight:600; color:var(--wine-deep); letter-spacing:-0.01em;}
+
+  header{ background:rgba(248,238,227,0.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:50;}
+  nav{ max-width:1120px; margin:0 auto; padding:18px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;}
+  .logo{ font-family:'Fraunces', serif; font-style:italic; font-weight:600; font-size:1.3rem; color:var(--wine-deep); text-decoration:none;}
+  .logo span{ color:var(--gold); }
+  .nav-links{ display:flex; gap:28px; align-items:center; font-size:0.9rem; font-weight:600;}
+  .nav-links a{ text-decoration:none; }
+  .btn{ background:var(--wine); color:var(--paper) !important; padding:10px 20px; border-radius:100px; text-decoration:none; font-weight:700; font-size:0.86rem;}
+
+  .page-header{ padding:64px 0 40px; text-align:center; }
+  .eyebrow{ font-weight:700; font-size:0.72rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold);}
+  .page-header h1{ font-size:clamp(2.2rem,4vw,3.2rem); margin:14px 0 16px;}
+  .page-header p{ color:var(--ink-soft); max-width:52ch; margin:0 auto; font-size:1.08rem;}
+
+  .timeline{ padding:24px 0 96px; }
+  .event-card{
+    background:var(--paper); border:1px solid var(--line); border-radius:6px;
+    padding:26px 28px; margin-bottom:20px; display:flex; gap:24px; align-items:flex-start;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .event-card:hover{ transform:translateY(-2px); box-shadow:0 10px 22px rgba(74,31,46,0.1); }
+  .event-card.past{ opacity:0.6; }
+  .event-date{
+    background:var(--wine-deep); color:var(--paper); border-radius:6px;
+    padding:12px 16px; text-align:center; min-width:74px; flex-shrink:0;
+  }
+  .event-date .day{ font-family:'Fraunces', serif; font-size:1.5rem; font-weight:600; line-height:1; }
+  .event-date .month{ font-size:0.7rem; text-transform:uppercase; letter-spacing:0.06em; margin-top:2px; }
+  .event-content{ flex:1; }
+  .event-status{
+    display:inline-block; font-size:0.7rem; font-weight:700; letter-spacing:0.06em; text-transform:uppercase;
+    padding:3px 10px; border-radius:100px; margin-bottom:10px;
+  }
+  .status-open{ background:rgba(110,143,107,0.18); color:var(--sage-deep); }
+  .status-soon{ background:rgba(192,138,46,0.18); color:var(--gold); }
+  .status-closed{ background:rgba(74,31,46,0.1); color:var(--ink-soft); }
+  .event-content h3{ font-size:1.2rem; margin-bottom:8px; }
+  .event-content p{ color:var(--ink-soft); font-size:0.95rem; margin-bottom:14px; }
+  .event-link{ font-size:0.85rem; font-weight:700; color:var(--wine); text-decoration:none; }
+
+  .subscribe-band{
+    background:var(--wine-deep); color:var(--paper); padding:56px 0; text-align:center;
+  }
+  .subscribe-band h2{ color:var(--paper); font-size:clamp(1.6rem,2.6vw,2.1rem); margin-bottom:12px;}
+  .subscribe-band p{ color:rgba(255,251,246,0.78); max-width:46ch; margin:0 auto 24px; }
+  .subscribe-btn{
+    background:var(--gold); color:var(--wine-deep); padding:12px 26px; border-radius:100px;
+    text-decoration:none; font-weight:700; display:inline-block;
+  }
+
+  footer{ background:var(--wine-deep); color:rgba(255,251,246,0.7); padding:32px 0; text-align:center; font-size:0.85rem; border-top:1px solid rgba(255,255,255,0.1);}
+  footer a{ color:var(--gold-light); text-decoration:none; }
+
+  @media (max-width:600px){
+    .event-card{ flex-direction:column; gap:14px; }
+    .nav-links{ font-size:0.82rem; gap:16px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html" class="logo">Dança em <span>Sincronia</span></a>
+    <div class="nav-links">
+      <a href="index.html#artigos">Artigos</a>
+      <a href="produtos.html">Materiais</a>
+      <a href="novidades.html">Novidades</a>
+      <a href="quem-sou.html">Quem Sou</a>
+      <a href="contato.html">Contato</a>
+      <a href="index.html#workshop" class="btn">Workshop</a>
+    </div>
+  </nav>
+</header>
+
+<section class="page-header">
+  <div class="wrap">
+    <p class="eyebrow">Fique por dentro</p>
+    <h1>Novidades</h1>
+    <p>Próximos workshops, aulas ao vivo e eventos — tudo em um só lugar para você não perder nenhuma vaga.</p>
+  </div>
+</section>
+
+<section class="timeline">
+  <div class="wrap">
+
+    <div class="event-card">
+      <div class="event-date">
+        <div class="day">🗓️</div>
+        <div class="month">Em breve</div>
+      </div>
+      <div class="event-content">
+        <span class="event-status status-soon">Data em definição</span>
+        <h3>Dança em Sincronia — Workshop ao vivo</h3>
+        <p>2 aulas ao vivo sobre técnica avançada para turmas mistas, com eBook de bônus para os primeiros inscritos. Entre no grupo de avisos para saber a data em primeira mão.</p>
+        <a href="https://chat.whatsapp.com/EiyjzE98fac7EIxm6pbpyz?s=cl&amp;p=a&amp;mlu=0&amp;ilr=0" target="_blank" rel="noopener" class="event-link">Quero ser avisado(a) →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="subscribe-band">
+  <div class="wrap">
+    <h2>Não perca o próximo evento</h2>
+    <p>Entre no grupo de avisos para ser o primeiro a saber quando novas vagas abrirem.</p>
+    <a href="https://chat.whatsapp.com/EiyjzE98fac7EIxm6pbpyz?s=cl&amp;p=a&amp;mlu=0&amp;ilr=0" target="_blank" rel="noopener" class="subscribe-btn">Entrar no grupo de avisos</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Dança em Sincronia · <a href="index.html">Voltar ao início</a></p>
+</footer>
+
+</body>
+</html>

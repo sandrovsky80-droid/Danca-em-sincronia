@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NGBDHKY9RR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NGBDHKY9RR');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Materiais — Dança em Sincronia</title>
+<meta name="description" content="eBooks, cadernos e planos de treinamento para dançarinos e coreógrafos de ministérios cristãos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #F8EEE3; --bg-warm:#F3E4D4; --ink:#241820; --ink-soft:#4A3B42;
+    --wine:#4A1F2E; --wine-deep:#331521; --gold:#C08A2E; --gold-light:#E3B667;
+    --sage:#6E8F6B; --sage-deep:#4F6B4D; --line:rgba(36,24,32,0.14); --paper:#FFFBF6;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{ background:var(--bg); color:var(--ink); font-family:'Karla',sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased; position:relative; overflow-x:hidden;}
+  a{color:inherit;}
+  .wrap{max-width:980px; margin:0 auto; padding:0 24px; position:relative; z-index:2;}
+  h1,h2,h3{ font-family:'Fraunces', serif; font-weight:600; color:var(--wine-deep); letter-spacing:-0.01em;}
+
+  .ribbon-layer{ position:absolute; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:1; overflow:visible; }
+  .ribbon-path{ fill:none; stroke:url(#ribbonGradient); stroke-width:2.5; stroke-linecap:round; opacity:0.5; }
+  @media (prefers-reduced-motion: no-preference){
+    .ribbon-path{ stroke-dasharray:2600; stroke-dashoffset:2600; animation:ribbonDraw 3.4s cubic-bezier(.16,.84,.44,1) forwards; }
+  }
+  @keyframes ribbonDraw{ to{ stroke-dashoffset:0; } }
+
+  .lp-header{ padding:26px 0 0; text-align:center; position:relative; z-index:3; }
+  .logo{ font-family:'Fraunces', serif; font-style:italic; font-weight:600; font-size:1.25rem; color:var(--wine-deep); text-decoration:none;}
+  .logo span{ color:var(--gold); }
+  .back-link{ display:inline-block; margin-top:8px; font-size:0.76rem; color:var(--ink-soft); text-decoration:none; }
+  .back-link:hover{ color:var(--wine); }
+
+  .hero{ padding:52px 0 40px; text-align:center; position:relative; }
+  .eyebrow{ font-weight:700; font-size:0.72rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold);}
+  .hero h1{ font-size:clamp(2.3rem,5.6vw,3.8rem); margin:16px 0 20px; line-height:1.08; letter-spacing:-0.02em;}
+  .hero h1 em{ font-style:italic; color:var(--gold); font-weight:500; }
+  .hero p.lead{ color:var(--ink-soft); max-width:46ch; margin:0 auto 30px; font-size:1.12rem; }
+  .hero-cta{
+    display:inline-flex; align-items:center; gap:10px;
+    background:var(--wine); color:var(--paper); padding:15px 30px; border-radius:100px;
+    text-decoration:none; font-weight:700; font-size:0.96rem;
+    box-shadow:0 10px 24px rgba(74,31,46,0.28);
+    transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+  }
+  .hero-cta:hover{ transform:translateY(-2px); box-shadow:0 14px 30px rgba(74,31,46,0.34); background:var(--wine-deep); }
+  .hero-micro{ margin-top:16px; font-size:0.82rem; color:var(--ink-soft); }
+  .hero-micro strong{ color:var(--sage-deep); }
+
+  .section-head{ text-align:center; margin-bottom:36px; }
+  .section-head h2{ font-size:clamp(1.7rem,3.2vw,2.3rem); }
+  .section-head p{ color:var(--ink-soft); margin-top:8px; font-size:1rem; }
+
+  /* Grid de materiais individuais */
+  .products{ padding:52px 0 20px; position:relative; }
+  .product-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:22px; }
+  .product-card{
+    background:var(--paper); border:1px solid var(--line); border-radius:14px;
+    overflow:hidden; display:flex; flex-direction:column;
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .product-card:hover{ transform:translateY(-3px); box-shadow:0 18px 36px rgba(74,31,46,0.14); }
+  .product-cover{
+    height:130px; display:flex; align-items:center; justify-content:center; padding:16px;
+    font-family:'Fraunces', serif; font-style:italic; font-size:0.98rem; color:rgba(255,255,255,0.92); text-align:center;
+  }
+  .cover-1{background:linear-gradient(150deg, var(--wine) 0%, var(--sage-deep) 100%);}
+  .cover-2{background:linear-gradient(150deg, var(--gold) 0%, var(--wine) 100%);}
+  .cover-3{background:linear-gradient(150deg, var(--sage) 0%, var(--wine-deep) 100%);}
+  .cover-4{background:linear-gradient(150deg, var(--wine) 0%, var(--gold) 100%);}
+  .product-body{ padding:22px 24px; display:flex; flex-direction:column; flex:1; }
+  .product-tag{ font-size:0.66rem; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:var(--sage-deep); margin-bottom:6px;}
+  .product-body h3{ font-size:1.12rem; margin-bottom:10px; line-height:1.28; min-height:2.5em;}
+  .product-body p.desc{ color:var(--ink-soft); font-size:0.88rem; margin-bottom:16px; flex:1; }
+  .product-footer{ display:flex; justify-content:space-between; align-items:center; margin-top:auto; padding-top:12px; border-top:1px solid var(--line); gap:10px; flex-wrap:wrap;}
+  .price-block{ display:flex; flex-direction:column; }
+  .price{ font-family:'Fraunces', serif; font-weight:700; font-size:1.3rem; color:var(--wine-deep); line-height:1.1;}
+  .price-parcela{ font-size:0.74rem; color:var(--ink-soft); }
+  .buy-btn{
+    background:var(--wine); color:var(--paper); padding:10px 18px; border-radius:100px;
+    text-decoration:none; font-weight:700; font-size:0.82rem; white-space:nowrap;
+    transition:background .2s ease, transform .2s ease;
+  }
+  .buy-btn:hover{ background:var(--wine-deep); transform:translateY(-1px); }
+
+  /* Kit destaque */
+  .kit-band{ padding:20px 0 60px; }
+  .kit-card{
+    background:var(--wine-deep); border-radius:18px; padding:40px 36px; position:relative; overflow:hidden;
+    display:grid; grid-template-columns:1fr auto; align-items:center; gap:28px;
+  }
+  .kit-badge{
+    position:absolute; top:22px; right:22px; background:var(--gold); color:var(--wine-deep);
+    font-size:0.66rem; font-weight:800; letter-spacing:0.06em; text-transform:uppercase;
+    padding:5px 12px; border-radius:100px;
+  }
+  .kit-eyebrow{ color:var(--gold-light); font-weight:700; font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; margin-bottom:10px;}
+  .kit-card h3{ color:var(--paper); font-size:clamp(1.5rem,2.6vw,2rem); margin-bottom:12px; }
+  .kit-card p.desc{ color:rgba(255,251,246,0.78); max-width:44ch; font-size:0.96rem; margin-bottom:8px;}
+  .kit-includes{ color:rgba(255,251,246,0.65); font-size:0.85rem; margin-top:10px; }
+  .kit-buy{ text-align:center; }
+  .kit-price{ font-family:'Fraunces', serif; font-weight:700; font-size:2.2rem; color:var(--paper); line-height:1;}
+  .kit-parcela{ color:rgba(255,251,246,0.65); font-size:0.82rem; margin:6px 0 18px; }
+  .kit-btn{
+    background:var(--gold); color:var(--wine-deep); padding:13px 28px; border-radius:100px;
+    text-decoration:none; font-weight:700; font-size:0.92rem; display:inline-block;
+    transition:background .2s ease, transform .2s ease;
+  }
+  .kit-btn:hover{ background:var(--gold-light); transform:translateY(-1px); }
+
+  /* Em breve */
+  .soon{ padding:20px 0 60px; }
+  .soon-grid{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  .soon-card{
+    background:var(--bg-warm); border:1px dashed var(--line); border-radius:14px;
+    padding:26px 24px; text-align:center;
+  }
+  .soon-tag{
+    display:inline-block; background:rgba(74,31,46,0.08); color:var(--wine); font-size:0.66rem; font-weight:800;
+    letter-spacing:0.08em; text-transform:uppercase; padding:4px 12px; border-radius:100px; margin-bottom:12px;
+  }
+  .soon-card h3{ font-size:1.15rem; margin-bottom:8px; }
+  .soon-card p{ color:var(--ink-soft); font-size:0.88rem; margin-bottom:16px; }
+  .soon-btn{
+    border:2px solid var(--wine); color:var(--wine); padding:9px 20px; border-radius:100px;
+    text-decoration:none; font-weight:700; font-size:0.82rem; display:inline-block;
+    transition:all .2s ease;
+  }
+  .soon-btn:hover{ background:var(--wine); color:var(--paper); }
+
+  /* Prova social */
+  .trust-band{ margin:20px 0 60px; padding:52px 0; text-align:center; background:var(--wine-deep); border-radius:20px; }
+  .trust-band .wrap{ max-width:640px; }
+  .quote-mark{ font-family:'Fraunces', serif; font-size:3.2rem; color:var(--gold); line-height:1; opacity:0.7; margin-bottom:8px; }
+  .trust-band p.quote{ color:var(--paper); font-family:'Fraunces', serif; font-style:italic; font-size:1.25rem; line-height:1.5; margin-bottom:18px; }
+  .trust-band .author{ color:rgba(255,251,246,0.65); font-size:0.85rem; }
+
+  /* FAQ */
+  .faq{ padding:20px 0 88px; }
+  .faq-list{ max-width:720px; margin:0 auto; }
+  details.faq-item{ background:var(--paper); border:1px solid var(--line); border-radius:10px; margin-bottom:12px; padding:18px 22px; }
+  details.faq-item summary{ font-weight:600; font-size:1rem; color:var(--wine-deep); cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:12px;}
+  details.faq-item summary::-webkit-details-marker{ display:none; }
+  details.faq-item summary::after{ content:'+'; font-size:1.4rem; color:var(--gold); font-weight:400; flex-shrink:0; }
+  details.faq-item[open] summary::after{ content:'–'; }
+  details.faq-item p{ color:var(--ink-soft); font-size:0.92rem; margin-top:12px; line-height:1.6; }
+
+  .final-cta{
+    background:linear-gradient(135deg, var(--wine) 0%, var(--wine-deep) 100%);
+    border-radius:20px; padding:60px 32px; text-align:center; margin-bottom:80px;
+  }
+  .final-cta h2{ color:var(--paper); font-size:clamp(1.6rem,3vw,2.2rem); margin-bottom:14px; }
+  .final-cta p{ color:rgba(255,251,246,0.8); max-width:44ch; margin:0 auto 26px; }
+  .final-cta .hero-cta{ background:var(--gold); color:var(--wine-deep); box-shadow:0 10px 24px rgba(192,138,46,0.35); }
+  .final-cta .hero-cta:hover{ background:var(--gold-light); }
+
+  .sticky-cta{
+    display:none; position:fixed; bottom:0; left:0; right:0; z-index:100;
+    background:var(--paper); border-top:1px solid var(--line);
+    padding:12px 20px; box-shadow:0 -8px 24px rgba(36,24,32,0.12);
+    align-items:center; justify-content:space-between; gap:12px;
+  }
+  .sticky-cta span{ font-size:0.84rem; font-weight:600; color:var(--wine-deep); }
+  .sticky-cta a{ background:var(--wine); color:var(--paper); padding:10px 20px; border-radius:100px; text-decoration:none; font-weight:700; font-size:0.86rem; white-space:nowrap;}
+
+  footer{ background:var(--wine-deep); color:rgba(255,251,246,0.65); padding:30px 0; text-align:center; font-size:0.82rem;}
+  footer a{ color:var(--gold-light); text-decoration:none; }
+
+  :focus-visible{ outline:3px solid var(--gold); outline-offset:2px; }
+
+  @media (max-width:760px){
+    .product-grid{ grid-template-columns:1fr; }
+    .kit-card{ grid-template-columns:1fr; text-align:center; }
+    .kit-card p.desc{ margin-left:auto; margin-right:auto; }
+    .soon-grid{ grid-template-columns:1fr; }
+    .trust-band{ margin:16px 16px 48px; border-radius:16px; }
+    .final-cta{ margin:0 16px 96px; border-radius:16px; padding:44px 22px; }
+    .sticky-cta{ display:flex; }
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0">
+  <defs>
+    <linearGradient id="ribbonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C08A2E"/>
+      <stop offset="50%" stop-color="#4A1F2E"/>
+      <stop offset="100%" stop-color="#6E8F6B"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<div class="ribbon-layer" aria-hidden="true">
+  <svg width="100%" height="2800" viewBox="0 0 400 2800" preserveAspectRatio="none" style="position:absolute; top:0; left:0;">
+    <path class="ribbon-path" d="M -20 40
+      C 120 110, 40 220, 180 280
+      S 380 420, 220 520
+      S 20 640, 160 760
+      C 260 830, 380 900, 260 1000
+      S 20 1140, 180 1260
+      C 300 1340, 360 1440, 200 1540
+      S -20 1700, 160 1820
+      C 280 1900, 340 2000, 180 2100
+      S 40 2260, 160 2380
+      C 280 2460, 340 2560, 180 2660
+      S 20 2760, 160 2800"/>
+  </svg>
+</div>
+
+<header class="lp-header">
+  <a href="index.html" class="logo">Dança em <span>Sincronia</span></a>
+  <a href="index.html" class="back-link">← voltar para o blog</a>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Materiais para sua jornada</p>
+    <h1>Aprofunde sua técnica<br>e sua <em>adoração</em></h1>
+    <p class="lead">eBooks, cadernos e planos de treinamento para quem já dança em ministério e quer evoluir — no seu tempo, direto do celular.</p>
+    <a href="#materiais" class="hero-cta">Ver materiais ↓</a>
+    <p class="hero-micro">✓ Acesso imediato &nbsp; ✓ Leitura no celular &nbsp; ✓ <strong>Sem experiência necessária</strong></p>
+  </div>
+</section>
+
+<section class="products" id="materiais">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Escolha seu próximo passo</h2>
+      <p>Materiais avulsos para começar por onde faz mais sentido para você.</p>
+    </div>
+
+    <div class="product-grid">
+
+      <div class="product-card">
+        <div class="product-cover cover-1">Coreografia</div>
+        <div class="product-body">
+          <span class="product-tag">Coreografia</span>
+          <h3>Criação Coreográfica: Do Zero</h3>
+          <p class="desc">Aprenda a criar sua própria coreografia em 6 passos práticos, do conceito à execução em grupo.</p>
+          <div class="product-footer">
+            <div class="price-block">
+              <span class="price">R$147</span>
+              <span class="price-parcela">ou 12x de R$15,20</span>
+            </div>
+            <a href="https://pay.hotmart.com/F58920257K" class="buy-btn" target="_blank" rel="noopener">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-cover cover-2">Coreografia</div>
+        <div class="product-body">
+          <span class="product-tag">Coreografia</span>
+          <h3>Crie Coreografias que Transmitem sua Mensagem</h3>
+          <p class="desc">Um guia direto para transformar movimento em mensagem, conectando técnica e propósito na sua composição.</p>
+          <div class="product-footer">
+            <div class="price-block">
+              <span class="price">R$19,90</span>
+            </div>
+            <a href="https://pay.hotmart.com/V81773760F" class="buy-btn" target="_blank" rel="noopener">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-cover cover-3">Devocional</div>
+        <div class="product-body">
+          <span class="product-tag">Devocional</span>
+          <h3>Caderno Devocional do Artista Cristão</h3>
+          <p class="desc">Um espaço diário de reflexão para dançarinos e artistas que querem alinhar técnica e vida espiritual.</p>
+          <div class="product-footer">
+            <div class="price-block">
+              <span class="price">R$14,90</span>
+            </div>
+            <a href="https://pay.hotmart.com/I98093824O" class="buy-btn" target="_blank" rel="noopener">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-cover cover-4">Treinamento</div>
+        <div class="product-body">
+          <span class="product-tag">Treinamento</span>
+          <h3>Plano de Treinamento Anual para Ministérios de Dança</h3>
+          <p class="desc">Um planejamento completo de 12 meses para estruturar o crescimento técnico e espiritual do seu ministério.</p>
+          <div class="product-footer">
+            <div class="price-block">
+              <span class="price">R$49,90</span>
+            </div>
+            <a href="https://pay.hotmart.com/K98432622Y" class="buy-btn" target="_blank" rel="noopener">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="kit-band">
+    <div class="kit-card">
+      <span class="kit-badge">Melhor custo-benefício</span>
+      <div>
+        <p class="kit-eyebrow">Pacote completo</p>
+        <h3>Kit All in One</h3>
+        <p class="desc">Todos os materiais essenciais para técnica, coreografia e devocional reunidos em um único pacote — por menos do que comprar em separado.</p>
+        <p class="kit-includes">Inclui os principais materiais de coreografia, treinamento e devocional em um só lugar.</p>
+      </div>
+      <div class="kit-buy">
+        <div class="kit-price">R$97</div>
+        <div class="kit-parcela">ou 12x de R$10,03</div>
+        <a href="https://pay.hotmart.com/F98357519A" class="kit-btn" target="_blank" rel="noopener">Quero o Kit completo</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section class="soon">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Em breve</h2>
+      <p>Novos formatos de acompanhamento mais profundo, chegando em breve.</p>
+    </div>
+    <div class="soon-grid">
+      <div class="soon-card">
+        <span class="soon-tag">Em breve</span>
+        <h3>Mentoria "Arte Cristã com Excelência"</h3>
+        <p>Acompanhamento próximo para levar sua arte e seu ministério a outro nível de excelência técnica e espiritual.</p>
+        <a href="https://pay.hotmart.com/J91852821G" class="soon-btn" target="_blank" rel="noopener">Saiba mais</a>
+      </div>
+      <div class="soon-card">
+        <span class="soon-tag">Em breve</span>
+        <h3>Studio Worship Academy</h3>
+        <p>A formação mais completa para dançarinos e coreógrafos de ministério — em breve, com todos os detalhes por aqui.</p>
+        <a href="https://pay.hotmart.com/V97748389R" class="soon-btn" target="_blank" rel="noopener">Saiba mais</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="trust-band">
+    <div class="wrap">
+      <div class="quote-mark">"</div>
+      <p class="quote">[Espaço reservado para um depoimento real de aluno ou líder de ministério assim que você tiver o primeiro.]</p>
+      <p class="author">— [Nome, ministério/cidade]</p>
+    </div>
+  </div>
+</div>
+
+<section class="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Como recebo o material após a compra?</summary>
+        <p>O acesso é liberado automaticamente pela Hotmart assim que a compra é confirmada, direto no seu e-mail.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Preciso ter experiência em dança para aproveitar?</summary>
+        <p>Não. Os materiais são pensados para todo nível, do iniciante ao dançarino experiente.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Posso acessar pelo celular?</summary>
+        <p>Sim, todo o conteúdo é otimizado para leitura no celular, sem necessidade de aplicativos extras.</p>
+      </details>
+      <details class="faq-item">
+        <summary>O Kit All in One inclui todos os materiais da página?</summary>
+        <p>O Kit reúne os materiais essenciais de coreografia, treinamento e devocional em um único pacote com o melhor custo-benefício.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="final-cta">
+    <h2>Pronto para dar o próximo passo?</h2>
+    <p>Escolha o material que mais faz sentido para o seu momento no ministério.</p>
+    <a href="#materiais" class="hero-cta">Ver materiais ↑</a>
+  </div>
+</div>
+
+<div class="sticky-cta">
+  <span>Materiais a partir de R$14,90</span>
+  <a href="#materiais">Ver materiais</a>
+</div>
+
+<footer>
+  <p>© 2026 Dança em Sincronia · <a href="index.html">Voltar ao blog</a></p>
+</footer>
+
+</body>
+</html>
